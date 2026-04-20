@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request for Quote (RFQ) | Meriden Manufacturing</title>
+    <meta name="description" content="Submit a Request for Quote to Meriden Manufacturing for precision aerospace components and assemblies.">
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Background Slideshow -->
+    <div class="bg-slideshow">
+        <div class="slide active" style="background-image: url('images/aerospace_machining_bg_1776710098804.png');"></div>
+        <div class="slide" style="background-image: url('images/cnc_milling_bg_1776710121394.png');"></div>
+        <div class="slide" style="background-image: url('images/quality_assurance_bg_1776710138976.png');"></div>
+    </div>
+    <div class="bg-overlay"></div>
+
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="brand-logo">
+                <h1>MERIDEN</h1>
+                <p>Manufacturing</p>
+            </div>
+            
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html"><i class="fas fa-home"></i> <span>Home</span></a></li>
+                <li class="nav-item"><a href="about.html"><i class="fas fa-building"></i> <span>About Us</span></a></li>
+                <li class="nav-item"><a href="capabilities.html"><i class="fas fa-cogs"></i> <span>Capabilities</span></a></li>
+                <li class="nav-item"><a href="rfq.html" class="active"><i class="fas fa-file-invoice-dollar"></i> <span>RFQ</span></a></li>
+                <li class="nav-item"><a href="contact.html"><i class="fas fa-envelope"></i> <span>Contact Us</span></a></li>
+            </ul>
+            
+            <div class="contact-info-sidebar">
+                <p><i class="fas fa-phone"></i> 203.237.7481</p>
+                <p><i class="fas fa-map-marker-alt"></i> Meriden, CT</p>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="page-header stagger-1">
+                <h2 class="page-title">Request for <span>Quote</span></h2>
+                <p class="page-subtitle">Provide details about your project to receive a comprehensive manufacturing estimate.</p>
+            </header>
+
+            <div class="glass-panel stagger-2" style="max-width: 800px;">
+                <form action="#" method="POST" id="rfq-form">
+                    <div class="grid-2" style="gap: 1.5rem; margin-bottom: 1.5rem;">
+                        <div class="form-group" style="margin-bottom: 0;">
+                            <label for="firstName">First Name</label>
+                            <input type="text" id="firstName" name="firstName" class="form-control" required>
+                        </div>
+                        <div class="form-group" style="margin-bottom: 0;">
+                            <label for="lastName">Last Name</label>
+                            <input type="text" id="lastName" name="lastName" class="form-control" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="company">Company Name</label>
+                        <input type="text" id="company" name="company" class="form-control" required>
+                    </div>
+
+                    <div class="grid-2" style="gap: 1.5rem; margin-bottom: 1.5rem;">
+                        <div class="form-group" style="margin-bottom: 0;">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" class="form-control" required>
+                        </div>
+                        <div class="form-group" style="margin-bottom: 0;">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" class="form-control" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="projectType">Primary Service Required</label>
+                        <select id="projectType" name="projectType" class="form-control" style="appearance: none; background-color: rgba(0,0,0,0.4);">
+                            <option value="">Select a service...</option>
+                            <option value="cnc">CNC Machining</option>
+                            <option value="assembly">Assemblies</option>
+                            <option value="edm">Wire EDM</option>
+                            <option value="other">Other / Multiple</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="details">Project Details & Requirements</label>
+                        <textarea id="details" name="details" class="form-control" placeholder="Please describe quantities, materials, tolerances, and timeline expectations..."></textarea>
+                    </div>
+
+                    <!-- Note: For a real site, a file upload for blueprints/CAD files would be added here -->
+                    <div class="form-group" style="margin-bottom: 2rem;">
+                        <p style="font-size: 0.85rem; color: var(--text-muted);">
+                            <i class="fas fa-info-circle"></i> For submitting blueprints or CAD files, please submit this form and our engineering team will provide a secure upload link via email.
+                        </p>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Request for Quote</button>
+                    
+                    <p style="font-size: 0.8rem; text-align: center; margin-top: 1.5rem; margin-bottom: 0;">
+                        By submitting this form, you agree to our <a href="#" style="color: var(--accent-color);">Terms & Conditions</a> and <a href="#" style="color: var(--accent-color);">Privacy Policy</a>.
+                    </p>
+                </form>
+            </div>
+            <!-- Global Footer -->
+            <footer class="site-footer animate-on-scroll">
+                <div class="footer-col">
+                    <h4>Meriden Manufacturing</h4>
+                    <p>Precision aerospace components<br>and assemblies since 1965.</p>
+                    <p style="margin-top: 1rem;">&copy; 2026 Meriden Mfg. All rights reserved.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="capabilities.html">Capabilities</a></li>
+                        <li><a href="rfq.html">Request for Quote</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Certifications</h4>
+                    <ul>
+                        <li>AS9100 Certified Facility</li>
+                        <li>PWA 16 WELDING</li>
+                        <li>PWA 119 LASER BEAM</li>
+                        <li>PWA LCS SYSTEM</li>
+                    </ul>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <!-- AI Assistant UI -->
+    <div class="ai-assistant-wrapper">
+        <button id="ai-chat-btn" class="ai-assistant-button" aria-label="Open AI Assistant">
+            <i class="fas fa-robot"></i>
+        </button>
+        
+        <div id="ai-chat-window" class="ai-chat-window">
+            <div class="ai-chat-header">
+                <h4><i class="fas fa-robot" style="color: var(--accent-color);"></i> AI Product Guide</h4>
+                <button id="close-chat" class="close-chat"><i class="fas fa-times"></i></button>
+            </div>
+            <div id="chat-body" class="ai-chat-body">
+                <div class="ai-message">Hello! I am the Meriden Mfg AI Assistant. How can I help you navigate our services or find products today?</div>
+            </div>
+            <div class="ai-chat-input">
+                <input type="text" id="chat-input" placeholder="Type your question here...">
+                <button id="send-chat"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Simple form interaction (prevent default for demo)
+        document.getElementById('rfq-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = this.querySelector('button');
+            const originalText = btn.innerHTML;
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending Request...';
+            
+            setTimeout(() => {
+                btn.innerHTML = '<i class="fas fa-check"></i> RFQ Submitted Successfully';
+                btn.style.background = '#10b981';
+                this.reset();
+                
+                setTimeout(() => {
+                    btn.innerHTML = originalText;
+                    btn.style.background = '';
+                }, 3000);
+            }, 1500);
+        });
+    </script>
+</body>
+</html>
